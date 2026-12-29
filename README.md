@@ -46,6 +46,7 @@
 <br/>
 
 > Alternative versions are also available:
+> - [G.L.O.W. Web](gloweb/) : modern web version with 3D viewport.
 > - [G.L.O.W. Lite](glow_lite/) : a lightweight version without the ML model.
 > - [G.L.O.W.++](glow++/) : an optimized C++ implementation.
 

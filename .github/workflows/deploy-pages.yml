@@ -51,6 +51,8 @@ jobs:
           cp glow_lite/docs/info_lite.md _site/glow_lite/docs/
           cp 'glow++/docs/info.md' '_site/glow++/docs/'
           cp -R gloweb/dist/. _site/gloweb/
+          python generate_sitemap.py --site-dir _site
+          cp sitemap.xml _site/sitemap.xml
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
